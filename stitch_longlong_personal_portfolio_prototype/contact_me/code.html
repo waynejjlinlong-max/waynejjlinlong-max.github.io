@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Me | Longlong</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#8455ef",
+                    "surface": "#fef7ff",
+                    "primary-fixed": "#e9ddff",
+                    "secondary-fixed": "#ffd8e7",
+                    "primary": "#6b38d4",
+                    "on-primary": "#ffffff",
+                    "outline": "#7b7486",
+                    "surface-variant": "#e7e0ed",
+                    "on-secondary-container": "#76014e",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#322f39",
+                    "outline-variant": "#cbc3d7",
+                    "on-error": "#ffffff",
+                    "on-secondary-fixed": "#3d0026",
+                    "surface-container": "#f3ebf8",
+                    "on-surface-variant": "#494454",
+                    "on-tertiary-fixed": "#261a00",
+                    "error-container": "#ffdad6",
+                    "tertiary": "#765700",
+                    "surface-container-high": "#ede5f3",
+                    "on-primary-fixed-variant": "#5516be",
+                    "tertiary-container": "#956e00",
+                    "primary-fixed-dim": "#d0bcff",
+                    "inverse-primary": "#d0bcff",
+                    "inverse-on-surface": "#f5eefb",
+                    "on-background": "#1d1a23",
+                    "secondary-container": "#fc79bd",
+                    "on-surface": "#1d1a23",
+                    "on-secondary-fixed-variant": "#85145a",
+                    "error": "#ba1a1a",
+                    "on-primary-container": "#fffbff",
+                    "secondary-fixed-dim": "#ffafd3",
+                    "tertiary-fixed": "#ffdf9f",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#ded7e4",
+                    "surface-container-low": "#f8f1fe",
+                    "on-tertiary-fixed-variant": "#5c4300",
+                    "surface-tint": "#6d3bd7",
+                    "surface-container-highest": "#e7e0ed",
+                    "on-tertiary-container": "#fffbff",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#a43073",
+                    "tertiary-fixed-dim": "#f9bd22",
+                    "on-secondary": "#ffffff",
+                    "background": "#fef7ff",
+                    "surface-bright": "#fef7ff",
+                    "on-primary-fixed": "#23005c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "16px",
+                    "gutter": "24px",
+                    "lg": "40px",
+                    "margin-desktop": "auto",
+                    "xl": "64px",
+                    "md": "24px",
+                    "margin-mobile": "20px",
+                    "base": "4px",
+                    "xs": "8px"
+            },
+            "fontFamily": {
+                    "label-md": ["Outfit"],
+                    "display-mobile": ["Outfit"],
+                    "display": ["Outfit"],
+                    "headline-md": ["Outfit"],
+                    "headline-sm": ["Outfit"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Outfit"],
+                    "body-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "label-md": ["0.875rem", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-mobile": ["2.25rem", {"lineHeight": "1.1", "fontWeight": "800"}],
+                    "display": ["3.052rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "headline-md": ["1.953rem", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-sm": ["1.563rem", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-lg": ["1.25rem", {"lineHeight": "1.6", "fontWeight": "500"}],
+                    "headline-lg": ["2.441rem", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .dot-grid {
+        background-image: radial-gradient(#1E293B 1px, transparent 1px);
+        background-size: 16px 16px;
+      }
+      .sticker-shadow {
+        box-shadow: 4px 4px 0px 0px #1E293B;
+      }
+      .sticker-shadow-hover:hover {
+        box-shadow: 6px 6px 0px 0px #1E293B;
+        transform: translateY(-2px);
+      }
+      .sticker-shadow-active:active {
+        box-shadow: 2px 2px 0px 0px #1E293B;
+        transform: translateY(2px);
+      }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-background min-h-screen flex flex-col overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="max-w-[1200px] mx-auto flex justify-between items-center w-full px-gutter mt-xs bg-transparent">
+<div class="font-display text-display bg-tertiary text-on-tertiary w-12 h-12 flex items-center justify-center border-2 border-on-background shadow-[4px_4px_0px_0px_#1E293B] rounded-full">
+            L
+        </div>
+<nav class="hidden md:flex gap-lg items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Home</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">About Me</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Works</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Contact Me</a>
+</nav>
+<button class="bg-primary-container text-on-primary-container font-label-md text-label-md px-lg py-xs rounded-full border-2 border-on-background shadow-[4px_4px_0px_0px_#1E293B] hover:translate-y-[-2px] hover:shadow-[6px_6px_0px_0px_#1E293B] active:translate-y-[2px] active:shadow-[2px_2px_0px_0px_#1E293B] transition-all">
+            Let's Talk
+        </button>
+</header>
+<main class="flex-grow w-full max-w-[1200px] mx-auto px-gutter py-xl relative">
+<!-- Decoration Primitives -->
+<div class="absolute top-20 right-[-40px] w-32 h-32 bg-secondary-container rounded-full opacity-20 -z-10 blur-xl"></div>
+<div class="absolute bottom-10 left-[-20px] w-24 h-24 bg-tertiary-fixed-dim rounded-lg rotate-12 opacity-30 -z-10"></div>
+<div class="absolute top-1/2 right-10 w-12 h-12 bg-primary-fixed rounded-full -z-10 sticker-shadow"></div>
+<!-- Page Header Area -->
+<div class="flex flex-col items-center text-center mb-xl relative">
+<div class="relative mb-md">
+<!-- Dot Grid Band -->
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-12 dot-grid opacity-30 -z-10"></div>
+<!-- Avatar -->
+<div class="w-32 h-32 rounded-full border-2 border-on-background bg-surface-container-highest sticker-shadow overflow-hidden flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-6xl" data-icon="person">person</span>
+</div>
+</div>
+<h1 class="font-display text-display mb-xs">Contact Me</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Let’s connect! Say hello — I’d love to hear from you.
+            </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg items-start">
+<!-- Contact Methods Column -->
+<div class="lg:col-span-5 space-y-md">
+<!-- WeChat Card -->
+<div class="bg-surface-container-lowest border-2 border-on-background p-sm flex items-center gap-md sticker-shadow sticker-shadow-hover transition-all">
+<div class="w-16 h-16 rounded-full bg-tertiary-fixed flex items-center justify-center border-2 border-on-background">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-3xl" data-icon="chat">chat</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm">WeChat</p>
+<p class="font-body-md text-on-surface-variant">@longlong_connect</p>
+</div>
+</div>
+<!-- GitHub Card -->
+<div class="bg-surface-container-lowest border-2 border-on-background p-sm flex items-center gap-md sticker-shadow sticker-shadow-hover transition-all">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center border-2 border-on-background">
+<span class="material-symbols-outlined text-on-primary-fixed text-3xl" data-icon="code">code</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm">GitHub</p>
+<p class="font-body-md text-on-surface-variant">github.com/longlong</p>
+</div>
+</div>
+<!-- Xiaohongshu Card -->
+<div class="bg-surface-container-lowest border-2 border-on-background p-sm flex items-center gap-md sticker-shadow sticker-shadow-hover transition-all">
+<div class="w-16 h-16 rounded-full bg-secondary-fixed flex items-center justify-center border-2 border-on-background">
+<span class="material-symbols-outlined text-on-secondary-fixed text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<p class="font-headline-sm text-headline-sm">Xiaohongshu</p>
+<p class="font-body-md text-on-surface-variant">@longlong_design</p>
+</div>
+</div>
+<!-- Floating Decor Shape -->
+<div class="mt-lg flex justify-center lg:justify-start">
+<div class="w-16 h-8 bg-primary-container rounded-full sticker-shadow rotate-[-15deg]"></div>
+</div>
+</div>
+<!-- Form Column -->
+<div class="lg:col-span-7 bg-surface-container-low border-2 border-on-background p-lg sticker-shadow relative overflow-hidden">
+<!-- Pink Decoration Sticker -->
+<div class="absolute -top-6 -right-6 w-20 h-20 bg-secondary-container rounded-full opacity-50 -z-0"></div>
+<form class="relative z-10 space-y-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="space-y-xs">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant">Name</label>
+<input class="w-full bg-white border-2 border-on-background rounded-lg p-sm focus:ring-0 focus:border-primary focus:shadow-[4px_4px_0px_0px_#6b38d4] transition-all outline-none" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant">Email</label>
+<input class="w-full bg-white border-2 border-on-background rounded-lg p-sm focus:ring-0 focus:border-primary focus:shadow-[4px_4px_0px_0px_#6b38d4] transition-all outline-none" placeholder="hello@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-label-md uppercase text-on-surface-variant">Message</label>
+<textarea class="w-full bg-white border-2 border-on-background rounded-lg p-sm focus:ring-0 focus:border-primary focus:shadow-[4px_4px_0px_0px_#6b38d4] transition-all outline-none" placeholder="Write your message here..." rows="5"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-headline-sm text-headline-sm py-sm rounded-lg border-2 border-on-background sticker-shadow sticker-shadow-hover sticker-shadow-active transition-all" type="submit">
+                        Send Message
+                    </button>
+</form>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container border-t-2 border-on-background mt-xl">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter py-lg max-w-[1200px] mx-auto w-full">
+<div class="font-display text-display text-primary mb-md md:mb-0">
+                L
+            </div>
+<nav class="flex gap-md mb-md md:mb-0">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">About Me</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="#">Works</a>
+<a class="font-body-md text-body-md text-primary underline" href="#">Contact Me</a>
+</nav>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                © Longlong
+            </p>
+</div>
+</footer>
+</body></html>

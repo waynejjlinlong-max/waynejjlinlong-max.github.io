@@ -1,0 +1,31 @@
+.curved-loop-jacket {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 1rem 0;
+}
+
+.curved-loop-svg {
+  user-select: none;
+  width: 100%;
+  aspect-ratio: 100 / 12;
+  overflow: visible;
+  display: block;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  fill: #fffbff;
+  font-family: 'Outfit', system-ui, sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+}
+
+.curved-loop-brand {
+  fill: #fffbff;
+}
+
+.curved-loop-page {
+  fill: #6b38d4;
+}
